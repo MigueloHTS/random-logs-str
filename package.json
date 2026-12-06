@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/MigueloHTS/random-logs-str#readme",
   "bin" : {
-    "random-logs-str": "./bin/global.js"
+    "random-logs-str": "bin/global.js"
   },
   "preferGlobal": true
 }
