@@ -1,0 +1,25 @@
+{
+  "name": "random-logs-str",
+  "version": "1.0.0",
+  "description": "This a package that print in console random strings",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MigueloHTS/random-logs-str.git"
+  },
+  "keywords": [],
+  "author": "Miguel Angel Hernández <miguel0315torresh@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MigueloHTS/random-logs-str/issues"
+  },
+  "homepage": "https://github.com/MigueloHTS/random-logs-str#readme",
+  "bin" : {
+    "random-logs-str": "./bin/global.js"
+  },
+  "preferGlobal": true
+}
