@@ -13,7 +13,7 @@ const messages = [
     "Este commit fue patrocinado por Stack Overflow.",
     "Borré node_modules y ahora tengo 40 GB libres 🎉",
     "Funcionaba hace 5 minutos, lo juro.",
-    "Comentario del pasado: 'esto lo arreglo luego'. Spoiler: nunca.",
+    "Comentario del pasado: 'esto lo arreglo luego'. Spoiler: nunca."
 ]
 
 const funnyCommit = () => {
