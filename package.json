@@ -1,6 +1,6 @@
 {
   "name": "random-logs-str",
-  "version": "1.1.0",
+  "version": "1.0.0",
   "description": "This a package that print in console random strings",
   "main": "index.js",
   "scripts": {
@@ -18,8 +18,8 @@
     "url": "https://github.com/MigueloHTS/random-logs-str/issues"
   },
   "homepage": "https://github.com/MigueloHTS/random-logs-str#readme",
-  "bin": {
-    "random-logs-str": "bin/global.js"
+  "bin" : {
+    "random-logs-str": "./bin/global.js"
   },
   "preferGlobal": true
 }
